@@ -97,8 +97,7 @@ Fichiers produits dans `/kaggle/working/` : `task1_model.pt`, `task1_embeddings.
 ├── MMCTR_Task1_Task2_COMPLETE.ipynb
 ├── README.md
 ├── docs/architecture_generale.png
-├── results/            # CSV, JSON et graphiques de l'exécution
-└── presentation/       # support de présentation
+
 ```
 
 ## Limites
@@ -109,10 +108,5 @@ Fichiers produits dans `/kaggle/working/` : `task1_model.pt`, `task1_embeddings.
 - Vérifier que le dataset vient bien de **MicroLens_1M_x2** : la version x1 contenait une fuite de label (d'après le README officiel).
 - Les poids, embeddings et données ne sont pas versionnés dans ce dépôt (voir `.gitignore`).
 
-## Références
-
-- Dépôt officiel : https://github.com/reczoo/WWW2025_MMCTR_Challenge
-- FuxiCTR : https://github.com/reczoo/FuxiCTR
-- Page du challenge : https://erel-mir.github.io/challenge/mmctr-track2
 
 Les données MicroLens ont leur propre licence : elles ne sont pas redistribuées ici.
