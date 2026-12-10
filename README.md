@@ -6,7 +6,7 @@ Prédiction de CTR multimodale en cascade sur **MicroLens-1M (x2)**, pour le cha
 Le projet tient dans **un seul notebook** exécutable de haut en bas sur Kaggle (GPU Tesla T4) :
 `MMCTR_Task1_Task2_COMPLETE.ipynb`.
 
-![Architecture générale](docs/architecture_generale.png)
+![Architecture générale](Docs/architecture_generale.png)
 
 ## Le challenge en bref
 
